@@ -1,0 +1,18 @@
+# ComedyClipper MVP
+
+> 「ComedyClipper MVP」は、無料で利用できるWebサイトです。会員登録は不要で、スマートフォン・パソコンから利用できます。
+
+## ページ
+
+- [ComedyClipper MVP | お笑いチャンネル切り抜きツール](index.html): ComedyClipper MVP | お笑いチャンネル切り抜きツール。Comedy Channel Clipper MVP
+
+## よくある質問
+
+- 「ComedyClipper MVP」は無料で使えますか？
+  - はい。無料で利用できます。会員登録も不要です。
+- スマートフォンでも使えますか？
+  - はい。スマートフォン・タブレット・パソコンのブラウザに対応しています。
+
+最終更新: 2026-12-05
+
+<!-- aio-generated -->
